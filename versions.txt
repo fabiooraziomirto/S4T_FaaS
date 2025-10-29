@@ -1,0 +1,2 @@
+mariorossi851234/lrod:v1.5 -> server no security (works with mariorossi851234/iotronic-loadbalancer:v1.0)
+mariorossi851234/lrod:v1.6 -> server with security (works with mariorossi851234/iotronic-loadbalancer:v1.1)
